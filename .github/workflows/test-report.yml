@@ -14,7 +14,7 @@ jobs:
       checks: write
 
     steps:
-      - uses: dorny/test-reporter@v3.2.0
+      - uses: dorny/test-reporter@v3.3.1
         with:
           use-actions-summary: false
           artifact: test-reports
